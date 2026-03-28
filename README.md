@@ -39,6 +39,6 @@
 ### 2. Running the Scanner
 Clone the repository and run the main script:
 ```bash
-git clone [https://github.com/YOUR_USERNAME/AWS-CSPM.git](https://github.com/YOUR_USERNAME/AWS-CSPM.git)
+git clone [https://github.com/Jins-Augustine/AWS-CSPM](https://github.com/Jins-Augustine/AWS-CSPM)
 cd AWS-CSPM
 python3 scanner.py
